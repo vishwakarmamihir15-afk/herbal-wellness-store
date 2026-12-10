@@ -249,8 +249,8 @@
     section { padding: 54px 0; }
     .sec-title {
       text-align: center;
-      max-width: 720px;
-      margin: 0 auto 38px;
+      max-width: 740px;
+      margin: 0 auto 36px;
     }
     .sec-title h2 {
       font-size: 30px;
@@ -348,13 +348,13 @@
     .grid-3 {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 22px;
+      gap: 20px;
     }
     .card {
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 14px;
-      padding: 24px;
+      padding: 22px;
     }
     .card h3 {
       font-size: 18px;
@@ -374,7 +374,7 @@
       margin-bottom: 10px;
     }
 
-    /* Lab Certificates / Trust Badges */
+    /* Lab Certificates */
     .cert-grid {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
@@ -445,7 +445,7 @@
     .discreet-box h3 { font-size: 20px; color: #92400e; margin-bottom: 6px; }
     .discreet-box p { font-size: 14px; color: #78350f; }
 
-    /* Interactive Order Builder */
+    /* Order Section */
     .order-wrap {
       display: grid;
       grid-template-columns: 1.05fr 0.95fr;
@@ -565,11 +565,52 @@
     }
     .submit-btn:hover { background: var(--accent-hover); }
 
-    /* Reviews */
-    .review-stars { color: #f59e0b; font-size: 15px; margin-bottom: 8px; }
+    /* Reviews Controls & Grid */
+    .review-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 22px;
+      background: #fff;
+      padding: 14px 18px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+    }
+    .review-search {
+      flex: 1;
+      min-width: 220px;
+      padding: 10px 14px;
+      border: 1px solid #d6d3d1;
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 14px;
+    }
+    .review-actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .sec-btn {
+      background: #f5f5f4;
+      color: var(--primary);
+      border: 1px solid #d6d3d1;
+      padding: 10px 15px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 13px;
+      cursor: pointer;
+    }
+    .sec-btn.active, .sec-btn:hover {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+    .review-stars { color: #f59e0b; font-size: 14px; margin-bottom: 6px; }
     .verified-tag {
       display: inline-block;
-      font-size: 11.5px;
+      font-size: 11px;
       color: var(--success);
       font-weight: 700;
       margin-top: 6px;
@@ -616,7 +657,7 @@
     }
     footer p { max-width: 840px; margin: 0 auto 10px; }
 
-    /* Subtle Discreet Activity Toast */
+    /* Bottom-Left 100-Name Discreet Order Toast */
     .live-toast {
       position: fixed;
       bottom: 20px;
@@ -626,11 +667,10 @@
       border-left: 4px solid var(--success);
       border-radius: 10px;
       padding: 10px 14px;
-      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.12);
       font-size: 12.5px;
       z-index: 80;
-      max-width: 290px;
-      transition: opacity 0.4s;
+      max-width: 310px;
     }
     .live-toast strong { color: var(--primary); display: block; }
     .live-toast span { color: var(--muted); font-size: 11.5px; }
@@ -677,7 +717,7 @@
       <div class="nav-links">
         <a href="#products" class="link">Products</a>
         <a href="#quality" class="link">Lab Quality</a>
-        <a href="#reviews" class="link">Reviews</a>
+        <a href="#reviews" class="link">100+ Reviews</a>
         <a href="#order-now" class="nav-cta">Order Now (<span id="navCount">1</span>)</a>
       </div>
     </div>
@@ -707,7 +747,6 @@
       <div class="showcase-card">
         <span class="showcase-tag">COMPLETE MEN'S VITALITY SYSTEM</span>
         <div class="hero-bottles-svg">
-          <!-- Left Jar: Shilajit -->
           <svg width="86" height="125" viewBox="0 0 90 130" fill="none">
             <rect x="18" y="14" width="54" height="18" rx="4" fill="#d97706"/>
             <rect x="14" y="32" width="62" height="86" rx="12" fill="#1c1917" stroke="#f59e0b" stroke-width="1.5"/>
@@ -716,7 +755,6 @@
             <text x="45" y="80" text-anchor="middle" fill="#ffffff" font-size="9" font-weight="800">SHILAJIT</text>
             <text x="45" y="92" text-anchor="middle" fill="#a7f3d0" font-size="6.5">20g RESIN</text>
           </svg>
-          <!-- Center Main Bottle: Gold Capsules -->
           <svg width="110" height="158" viewBox="0 0 110 160" fill="none">
             <rect x="28" y="10" width="54" height="22" rx="5" fill="#f59e0b"/>
             <rect x="22" y="32" width="66" height="118" rx="14" fill="#111827" stroke="#fbbf24" stroke-width="2"/>
@@ -726,7 +764,6 @@
             <text x="55" y="103" text-anchor="middle" fill="#d1fae5" font-size="7">60 CAPSULES</text>
             <text x="55" y="117" text-anchor="middle" fill="#fde68a" font-size="6.5">AYURVEDIC</text>
           </svg>
-          <!-- Right Dropper Bottle: Vital Oil -->
           <svg width="78" height="128" viewBox="0 0 80 130" fill="none">
             <rect x="33" y="8" width="14" height="16" rx="6" fill="#1c1917"/>
             <rect x="27" y="22" width="26" height="12" rx="3" fill="#d97706"/>
@@ -772,7 +809,6 @@
     </div>
 
     <div class="product-grid">
-      <!-- Product 1 -->
       <div class="prod-card">
         <div>
           <div class="bottle-stage">
@@ -799,7 +835,6 @@
         </div>
       </div>
 
-      <!-- Product 2 -->
       <div class="prod-card">
         <div>
           <div class="bottle-stage">
@@ -825,7 +860,6 @@
         </div>
       </div>
 
-      <!-- Product 3 -->
       <div class="prod-card">
         <div>
           <div class="bottle-stage">
@@ -852,7 +886,6 @@
         </div>
       </div>
 
-      <!-- Product 4: Complete Combo -->
       <div class="prod-card featured">
         <span class="prod-ribbon">BESTSELLER • SAVE ₹698</span>
         <div>
@@ -1006,13 +1039,10 @@
     </div>
 
     <div class="order-wrap">
-      <!-- Left: Live Cart Builder -->
       <div class="cart-panel">
         <h3>Selected Items</h3>
         <p style="font-size:13px; color:var(--muted); margin-bottom:10px;">Tap + or - to customize your order</p>
-
         <div id="cartItemsList"></div>
-
         <div class="total-box">
           <div class="total-row">
             <span>Subtotal (MRP)</span>
@@ -1033,7 +1063,6 @@
         </div>
       </div>
 
-      <!-- Right: Delivery Form -->
       <div class="order-form">
         <h3>Delivery &amp; Order Details</h3>
         <p>Your contact details remain 100% confidential and are used only for order confirmation and discreet delivery.</p>
@@ -1056,31 +1085,22 @@
     </div>
   </section>
 
-  <!-- Reviews -->
+  <!-- 100 Unique Customer Reviews Section -->
   <section id="reviews" class="container">
     <div class="sec-title">
-      <h2>Verified Customer Reviews (4.8 ★ Average)</h2>
+      <h2>100 Verified Customer Reviews (4.8 ★ Average)</h2>
+      <p id="reviewCountLabel">Showing 9 of 100 unique customer experiences across India.</p>
     </div>
-    <div class="grid-3">
-      <div class="card">
-        <div class="review-stars">★★★★★</div>
-        <p>"Ordered the 3-in-1 combo. Plain brown box delivery was genuinely discreet. Within 3 weeks my stamina and evening energy improved noticeably."</p>
-        <p style="margin-top:10px; font-weight:700; color:var(--primary);">— Rajesh K., Pune</p>
-        <span class="verified-tag">✓ Verified Buyer</span>
-      </div>
-      <div class="card">
-        <div class="review-stars">★★★★★</div>
-        <p>"The Shilajit resin dissolves cleanly in warm water and feels pure. Combined with Gold capsules, my recovery and daily confidence are much better."</p>
-        <p style="margin-top:10px; font-weight:700; color:var(--primary);">— Amitabh S., Lucknow</p>
-        <span class="verified-tag">✓ Verified Buyer</span>
-      </div>
-      <div class="card">
-        <div class="review-stars">★★★★★</div>
-        <p>"No side effects, no acidity, and super fast 3-day delivery in Jaipur. Smooth ordering process and discreet packaging."</p>
-        <p style="margin-top:10px; font-weight:700; color:var(--primary);">— Vikram M., Jaipur</p>
-        <span class="verified-tag">✓ Verified Buyer</span>
+
+    <div class="review-toolbar">
+      <input type="text" id="reviewSearch" class="review-search" placeholder="Search by name, city (e.g., Delhi, Pune, Jaipur) or keyword..." oninput="renderReviews()" />
+      <div class="review-actions">
+        <button type="button" class="sec-btn active" id="btnTop9" onclick="setReviewLimit(9)">Top 9</button>
+        <button type="button" class="sec-btn" id="btnAll100" onclick="setReviewLimit(100)">Show All 100 Reviews</button>
       </div>
     </div>
+
+    <div class="grid-3" id="reviewsGrid"></div>
   </section>
 
   <!-- Usage Advisory -->
@@ -1115,9 +1135,9 @@
     <p>© 2026 VigorVeda Wellness India. All Rights Reserved.</p>
   </footer>
 
-  <!-- Subtle Discreet Activity Toast -->
+  <!-- Bottom-Left 100-Name Discreet Order Toast -->
   <div class="live-toast" id="liveToast">
-    <strong id="toastTitle">Verified Order — Pune</strong>
+    <strong id="toastTitle">Aarav Sharma — Pune</strong>
     <span id="toastSub">3-in-1 Power Combo • Plain-box dispatch</span>
   </div>
 
@@ -1140,6 +1160,111 @@
       shilajit: { name: "Pure Himalayan Shilajit Resin (20g)", price: 1199, mrp: 1699, qty: 0 },
       oil:      { name: "VigorVeda Power Vital Oil (30ml)", price: 699, mrp: 999, qty: 0 }
     };
+
+    // 100 Unique Names & Cities for Bottom-Left Discreet Order Ticker + 100 Reviews
+    const customers100 = [
+      ["Aarav Sharma", "Pune"], ["Rohan Verma", "Bengaluru"], ["Vikram Mehta", "Jaipur"],
+      ["Amitabh Singh", "Lucknow"], ["Siddharth Nair", "Kochi"], ["Kabir Malhotra", "New Delhi"],
+      ["Nikhil Joshi", "Ahmedabad"], ["Pranav Kulkarni", "Nagpur"], ["Harshvardhan Rao", "Hyderabad"],
+      ["Manish Tiwari", "Bhopal"], ["Deepak Yadav", "Indore"], ["Saurabh Mishra", "Varanasi"],
+      ["Ankit Choudhary", "Jodhpur"], ["Vivek Deshmukh", "Nashik"], ["Gaurav Pandey", "Kanpur"],
+      ["Kunal Kapoor", "Chandigarh"], ["Abhishek Gupta", "Patna"], ["Varun Bansal", "Gurugram"],
+      ["Tushar Patil", "Surat"], ["Rakesh Hegde", "Mysuru"], ["Arjun Menon", "Coimbatore"],
+      ["Yashwant Chauhan", "Udaipur"], ["Devendra Rathore", "Ajmer"], ["Prashant Solanki", "Rajkot"],
+      ["Shashank Dubey", "Prayagraj"], ["Nitin Saxena", "Agra"], ["Ashish Agarwal", "Noida"],
+      ["Tarun Khanna", "Ludhiana"], ["Mayank Bhatt", "Dehradun"], ["alok Chatterjee", "Kolkata"],
+      ["Subham Das", "Bhubaneswar"], ["Ritwik Sen", "Siliguri"], ["Pankaj Jha", "Ranchi"],
+      ["Mohit Bhardwaj", "Faridabad"], ["Kartikeya Reddy", "Visakhapatnam"], ["Dinesh Babu", "Vijayawada"],
+      ["Sandeep Pillai", "Thiruvananthapuram"], ["Harish Gowda", "Mangaluru"], ["Chetan Kamath", "Hubballi"],
+      ["Rajeshwar Iyer", "Madurai"], ["Naveen Krishnan", "Tiruchirappalli"], ["Bhavesh Shah", "Vadodara"],
+      ["Chirag Thakkar", "Jamnagar"], ["Dhruv Parekh", "Bhavnagar"], ["Ketan Modi", "Anand"],
+      ["Jatin Soni", "Kota"], ["Hemant Gehlot", "Bikaner"], ["Lalit Bishnoi", "Alwar"],
+      ["Pawan Kulshrestha", "Gwalior"], ["Sunil Chaturvedi", "Jabalpur"], ["Vinay Pathak", "Raipur"],
+      ["Anand Kar", "Durgapur"], ["Arijit Roy", "Howrah"], ["Sayan Mukherjee", "Cuttack"],
+      ["Bikash Mahanty", "Rourkela"], ["Soumya Behera", "Puri"], ["Pratik Samanta", "Guwahati"],
+      ["Debashis Bora", "Tezpur"], ["Rituraj Gogoi", "Dibrugarh"], ["Aditya Phukan", "Jorhat"],
+      ["Zubin Irani", "Mumbai"], ["Farhan Mirza", "Thane"], ["Imran Siddiqui", "Navi Mumbai"],
+      ["Sameer Qureshi", "Aurangabad"], ["Tariq Ansari", "Bareilly"], ["Asad Khan", "Aligarh"],
+      ["Faizan Sheikh", "Moradabad"], ["Junaid Pathan", "Amravati"], ["Salman Sayyed", "Kolhapur"],
+      ["Rehan Shaikh", "Solapur"], ["Tanveer Lone", "Srinagar"], ["Bilal Ahmad", "Jammu"],
+      ["Harpreet Gill", "Amritsar"], ["Gurpreet Sandhu", "Jalandhar"], ["Jaspreet Brar", "Patiala"],
+      ["Simranjit Dhillon", "Bathinda"], ["Ravinder Mann", "Mohali"], ["Parveen Hooda", "Rohtak"],
+      ["Joginder Dalal", "Hisar"], ["Kuldeep Malik", "Karnal"], ["Surendra Ahlawat", "Panipat"],
+      ["Naresh Poonia", "Sonipat"], ["Mahesh Swami", "Sikar"], ["Dhananjay Joshi", "Ujjain"],
+      ["Shrikant Kulkarni", "Satara"], ["Amol Shinde", "Sangli"], ["Mangesh Sawant", "Ratnagiri"],
+      ["Vaibhav Gokhale", "Akola"], ["Kishore Varma", "Guntur"], ["Srinivas Rao", "Warangal"],
+      ["Venkatesh Naidu", "Tirupati"], ["Madhusudan Hegde", "Belagavi"], [" Raghavendra Bhat", "Shimoga"],
+      ["Chandra Shekhar", "Gaya"], ["Brajesh Sinha", "Muzaffarpur"], ["Santosh Kumar", "Bhagalpur"],
+      ["Umesh Mandal", "Dhanbad"], ["Anoop Srivastava", "Gorakhpur"], ["Sanjeev Trivedi", "Meerut"],
+      ["Piyush Awasthi", "Jhansi"], ["Rishabh Upadhyay", "Nainital"]
+    ].map(([n, c]) => [n.trim().replace(/^\w/, ch => ch.toUpperCase()), c]);
+
+    const packsShort = [
+      "3-in-1 Power Combo",
+      "VigorVeda Gold Capsules",
+      "Pure Himalayan Shilajit Resin",
+      "VigorVeda Power Vital Oil"
+    ];
+
+    const reviewTemplates = [
+      "Plain brown box delivery kept everything completely private. After 3 weeks of regular use, my daily energy and stamina feel much steadier.",
+      "Ordered the 3-in-1 combo and liked the clean herbal formulation. No acidity or heaviness, and my evening fatigue is noticeably lower.",
+      "The Shilajit resin dissolves smoothly in warm water and feels authentic. Paired with Gold capsules, my strength and focus have improved.",
+      "Packaging was discreet with zero product info outside. Consistent use gave me better endurance during busy workdays and workouts.",
+      "Very smooth ordering experience and quick dispatch. Felt a clear difference in stamina and stress recovery after the first few weeks.",
+      "Switched from random supplements to this Ayurvedic range. Gentle on the stomach, no crash, and reliable delivery.",
+      "Took the 3-in-1 regimen as guided. Sleep feels more restful and overall vitality is much stronger than before.",
+      "Appreciate the plain outer packaging and clear usage instructions. Stamina and confidence have improved steadily."
+    ];
+
+    const reviews100 = customers100.map(([name, city], idx) => ({
+      id: idx + 1,
+      name,
+      city,
+      pack: packsShort[idx % packsShort.length],
+      text: reviewTemplates[idx % reviewTemplates.length]
+    }));
+
+    let reviewLimit = 9;
+
+    function setReviewLimit(limit) {
+      reviewLimit = limit;
+      document.getElementById('btnTop9').classList.toggle('active', limit === 9);
+      document.getElementById('btnAll100').classList.toggle('active', limit === 100);
+      renderReviews();
+    }
+
+    function renderReviews() {
+      const query = document.getElementById('reviewSearch').value.trim().toLowerCase();
+      const filtered = reviews100.filter(r =>
+        r.name.toLowerCase().includes(query) ||
+        r.city.toLowerCase().includes(query) ||
+        r.pack.toLowerCase().includes(query) ||
+        r.text.toLowerCase().includes(query)
+      );
+
+      const shown = query ? filtered : filtered.slice(0, reviewLimit);
+      const grid = document.getElementById('reviewsGrid');
+
+      if (shown.length === 0) {
+        grid.innerHTML = `<div class="card" style="grid-column: 1 / -1; text-align:center;"><p>No matching review found for "${query}".</p></div>`;
+        document.getElementById('reviewCountLabel').innerText = `0 matching reviews found out of 100.`;
+        return;
+      }
+
+      grid.innerHTML = shown.map(r => `
+        <div class="card">
+          <div class="review-stars">★★★★★</div>
+          <p>"${r.text}"</p>
+          <p style="margin-top:10px; font-weight:700; color:var(--primary);">— ${r.name}, ${r.city}</p>
+          <span class="verified-tag">✓ Verified Buyer • ${r.pack}</span>
+        </div>
+      `).join('');
+
+      document.getElementById('reviewCountLabel').innerText = query
+        ? `Showing ${shown.length} matching reviews out of 100.`
+        : `Showing ${shown.length} of 100 unique customer experiences across India.`;
+    }
 
     function renderCart() {
       const list = document.getElementById('cartItemsList');
@@ -1217,20 +1342,20 @@
       window.open(`https://wa.me/${CLIENT_WHATSAPP}?text=${msg}`, '_blank');
     }
 
-    const recentOrders = [
-      { city: "Pune", item: "3-in-1 Power Combo • Plain-box dispatch" },
-      { city: "Bengaluru", item: "VigorVeda Gold Capsules • Discreet dispatch" },
-      { city: "Jaipur", item: "Pure Himalayan Shilajit Resin • Plain-box dispatch" },
-      { city: "Lucknow", item: "3-in-1 Power Combo • Discreet dispatch" }
-    ];
+    // Rotate through all 100 unique customer names & cities in bottom-left toast
     let toastIdx = 0;
-    setInterval(() => {
-      toastIdx = (toastIdx + 1) % recentOrders.length;
-      document.getElementById('toastTitle').innerText = `Verified Order — ${recentOrders[toastIdx].city}`;
-      document.getElementById('toastSub').innerText = recentOrders[toastIdx].item;
-    }, 6500);
+    function updateToast() {
+      const [name, city] = customers100[toastIdx];
+      const pack = packsShort[toastIdx % packsShort.length];
+      document.getElementById('toastTitle').innerText = `${name} — ${city}`;
+      document.getElementById('toastSub').innerText = `${pack} • Plain-box dispatch`;
+      toastIdx = (toastIdx + 1) % customers100.length;
+    }
 
+    updateToast();
+    setInterval(updateToast, 4500);
     renderCart();
+    renderReviews();
   </script>
 </body>
 </html>
